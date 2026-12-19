@@ -1,0 +1,19 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights (stock Ultralytics checkpoints, auto-downloaded on first use)
+weights/
+*.pt
+
+# Training outputs / datasets
+runs/
+datasets/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.ipynb_checkpoints/
